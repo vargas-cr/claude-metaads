@@ -1,0 +1,3 @@
+[submodule "dependencies/meta-ads-skills"]
+	path = dependencies/meta-ads-skills
+	url = https://github.com/santmun/meta-ads-skills.git
